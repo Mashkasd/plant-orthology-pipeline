@@ -1,0 +1,21 @@
+# Raw and cleaned genome data (large, regenerable/downloadable)
+data/raw/*.fa
+data/raw/*.fasta
+data/raw/*.fa.gz
+data/clean/*.fa
+
+# Annotation outputs
+*.gff3
+*.gff
+
+# OrthoFinder results (large, regenerable)
+results/Results_*/
+results/proteomes/
+
+# Python/system junk
+__pycache__/
+*.pyc
+.DS_Store
+
+# Singularity/Docker images
+*.sif
