@@ -2,8 +2,10 @@
 data/raw/*.fa
 data/raw/*.fasta
 data/raw/*.fa.gz
-data/clean/*.fa
-
+logs/
+busco_downloads/
+*.err
+*.out
 # Annotation outputs
 *.gff3
 *.gff
